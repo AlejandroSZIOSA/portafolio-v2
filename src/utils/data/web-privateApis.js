@@ -35,7 +35,7 @@ export const WEB_PRIVATE_APIS = [
   {
     id: 7,
     updated_at: "june 12, 2026",
-    cardImgUrl: "",
+    cardImgUrl: "/images/web-private-apis-p/movies-preview.webp",
     title: "Movies App",
     isFavorite: true,
     version: "Stable",
