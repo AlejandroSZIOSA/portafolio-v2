@@ -24,18 +24,6 @@ export default function IntroSection() {
             {MESSAGES_DATA.meOnMobile.content}
           </p>
         </div>
-        {/*   <Message variant="my-current-focus">
-          <article>
-            <h3>
-              <span className="mr-2">🎯</span>
-              {MESSAGES_DATA.myCurrentFocus.title}
-            </h3>
-            <p>
-              <strong>{MESSAGES_DATA.myCurrentFocus.subtitle}</strong>
-            </p>
-            <p>{MESSAGES_DATA.myCurrentFocus.content}</p>
-          </article>
-        </Message> */}
         <Message variant="my-hobbies">
           <article>
             <h3>{MESSAGES_DATA.myHobbies.title}</h3>
@@ -48,7 +36,7 @@ export default function IntroSection() {
             <p>{MESSAGES_DATA.myWish.content}</p>
           </article>
         </Message>
-        {/* Desktop messages */}
+        {/* Desktop messages  REVISAR*/}
         <Message variant="center-desktop">
           <article className="w-max">
             <h3>

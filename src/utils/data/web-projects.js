@@ -34,7 +34,7 @@ export const WEB_DATA = [
     api: "",
     localStorage: "",
   },
-  {
+  /* {
     id: 2,
     updated_at: "December 03, 2025",
     cardImgUrl: "",
@@ -63,7 +63,7 @@ export const WEB_DATA = [
     crud: "All",
     api: "",
     localStorage: "yes",
-  },
+  }, */
   {
     id: 3, //different ids in all projects
     updated_at: "October 15, 2025",

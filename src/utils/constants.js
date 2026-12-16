@@ -26,11 +26,6 @@ export const MESSAGES_DATA = {
       </>
     ),
   },
-  myCurrentFocus: {
-    title: "My Current Focus",
-    subtitle: "Node.js(Ts), PostgreSQL, Copilot Assistance",
-    content: `“Functionality”,"Architecture","Good practices" & “Good prompts”`,
-  },
   myHobbies: {
     title: "My Hobbies",
     content: `“It-support”,“Training”,”International Checkers”`,

@@ -1,18 +1,5 @@
 export const TECHS = [
   {
-    id: 1,
-    title: "Java",
-    imgUrl: "/icons/techs/java.svg",
-    level: "1/5",
-  },
-  {
-    id: 2,
-    title: "Kotlin",
-    imgUrl: "/icons/techs/kotlin.svg",
-    level: "1/5",
-  },
-
-  {
     id: 3,
     title: "HTML",
     imgUrl: "/icons/techs/html.svg",
@@ -91,12 +78,6 @@ export const TECHS = [
     imgUrl: "/icons/techs/mysql-dark.svg",
     level: "1/5",
   },
-  /* {
-    id: 16,
-    title: "PostgreSQL",
-    imgUrl: "/icons/techs/postgresql-dark.svg",
-    level: "1/5",
-  }, */
   {
     id: 17,
     title: "Gimp",
