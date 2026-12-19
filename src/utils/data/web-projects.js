@@ -67,7 +67,8 @@ export const WEB_DATA = [
   {
     id: 3, //different ids in all projects
     updated_at: "October 15, 2025",
-    cardImgUrl: "",
+    cardImgUrl:
+      "/images/web-projects/vinilo-volador/vinilo-volador-400_300.webp",
     title: "Vinilo Volador",
     isFavorite: false,
     version: "Stable",
@@ -112,7 +113,7 @@ export const WEB_DATA = [
   {
     id: 20,
     updated_at: "October 18, 2026",
-    cardImgUrl: "/images/web-projects/task-reminder/prev.png",
+    cardImgUrl: "/images/web-projects/task-reminder/prev.webp",
     title: "Tasks Reminder",
     isFavorite: true,
     version: "1.6.5 Final",

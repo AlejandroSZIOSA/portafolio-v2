@@ -107,7 +107,7 @@ export const WEB_BACKEND_DB_DATA = [
   {
     id: 90,
     updated_at: "October 19, 2026",
-    cardImgUrl: "/images/web-backend-db/gato-volador/gvprev.png",
+    cardImgUrl: "/images/web-backend-db/gato-volador/gvprev.webp",
     title: "GatoVolador",
     isFavorite: true,
     version: "1.0.3",

@@ -3,7 +3,7 @@ export const WEB_APIS_DATA = [
     id: 4,
     updated_at: "October 14, 2025",
     cardImgUrl:
-      "/images/web-apis-projects/swedish-radio-player/radios_400_300.png",
+      "/images/web-apis-projects/swedish-radio-player/radios_400_300.webp",
     title: "Swedish Radio Player",
     isFavorite: true,
     version: "Stable",
@@ -36,7 +36,8 @@ export const WEB_APIS_DATA = [
   {
     id: 5,
     updated_at: "February 27, 2026",
-    cardImgUrl: "/images/web-apis-projects/starwars-encyclopedia/emperator.png",
+    cardImgUrl:
+      "/images/web-apis-projects/starwars-encyclopedia/emperator.webp",
     title: "StarWars Enciclopedia",
     isFavorite: true,
     version: "Stable",
