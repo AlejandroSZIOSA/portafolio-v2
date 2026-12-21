@@ -112,11 +112,11 @@ export const WEB_DATA = [
   },
   {
     id: 20,
-    updated_at: "October 18, 2026",
+    updated_at: "November 18, 2026",
     cardImgUrl: "/images/web-projects/task-reminder/prev.webp",
     title: "Tasks Reminder",
     isFavorite: true,
-    version: "1.6.5 Final",
+    version: "1.6.6 Final",
     description:
       "This app manage busy schedules, ensuring that important tasks or notes never get missed.",
     category: "Web-Client",

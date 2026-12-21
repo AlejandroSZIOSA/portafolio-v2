@@ -68,14 +68,14 @@ export const TECHS = [
   },
   {
     id: 14,
-    title: "MongoDB",
-    imgUrl: "/icons/techs/mongodb.svg",
+    title: "mySQL",
+    imgUrl: "/icons/techs/mysql-dark.svg",
     level: "1/5",
   },
   {
     id: 15,
-    title: "mySQL",
-    imgUrl: "/icons/techs/mysql-dark.svg",
+    title: "MongoDB",
+    imgUrl: "/icons/techs/mongodb.svg",
     level: "1/5",
   },
   {
