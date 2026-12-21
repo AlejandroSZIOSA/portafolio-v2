@@ -26,7 +26,7 @@ export const TECHS = [
   {
     id: 7,
     title: "React",
-    imgUrl: "/icons/techs/react.svg",
+    imgUrl: "/icons/techs/react-black.svg",
     level: "3/5",
   },
   {
