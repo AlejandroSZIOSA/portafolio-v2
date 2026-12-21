@@ -9,7 +9,9 @@ export function Tabs({ children, defaultValue, value, onValueChange }) {
 
   return (
     <TabsContext.Provider value={{ activeTab, setActiveTab }}>
-      <div className="w-full max-w-md md:min-w-[90%] mx-auto">{children}</div>
+      <div className="w-full max-w-md mx-auto md:flex md:flex-col md:gap-9 md:min-w-[90%]">
+        {children}
+      </div>
     </TabsContext.Provider>
   );
 }
