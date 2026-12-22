@@ -112,7 +112,7 @@ export const WEB_BACKEND_DB_DATA = [
     isFavorite: true,
     version: "1.0.5",
     description:
-      "A vinyl inventory system with up to 1,000 items, allowing the owner to manage their collection and update products without touching the frontend code.",
+      "A vinyl inventory system with up to 2,000 items, allowing the owner to manage their collection without touching the frontend code.",
     category: "Frontend+CMS", //key to identify the project type
     language: "JavaScript",
     framework: "React-Vite",
